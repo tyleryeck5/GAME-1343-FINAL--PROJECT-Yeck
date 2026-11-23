@@ -77,10 +77,10 @@ public class CombatController : MonoBehaviour
             Fire1();
         }
 
-        if (input.buttonEast && Fire2IsEnabled)
+        /*if (input.buttonEast && Fire2IsEnabled)
         {
             Fire2();
-        }
+        }*/
     }
 
     public void DrawDebugLine()
@@ -123,7 +123,7 @@ public class CombatController : MonoBehaviour
         
         cp.owner = this;
     }
-    public void Fire2()
+    /*public void Fire2()
     {
         SetSoundRandomPitch();
         
@@ -163,7 +163,7 @@ public class CombatController : MonoBehaviour
                 cp.RemoveFromWorld(false);
             }
         }
-    }
+    }*/
 
     public void SetSoundRandomPitch()
     {

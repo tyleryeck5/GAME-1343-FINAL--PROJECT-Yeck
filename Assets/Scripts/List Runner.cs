@@ -17,6 +17,8 @@ public class ListRunner : MonoBehaviour
     
     public bool hasDynamicDirection = false;
 
+    
+
     void Start()
     {
         pathListIndex = 0;
@@ -29,6 +31,8 @@ public class ListRunner : MonoBehaviour
 
     void Update()
     {
+        
+
         if (hasDynamicDirection)
 
         { UpdateMoveDirection(); }

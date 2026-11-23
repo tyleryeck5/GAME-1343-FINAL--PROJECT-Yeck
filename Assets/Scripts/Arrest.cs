@@ -4,37 +4,42 @@ public class Arrest : MonoBehaviour
 
     
 {
+    //public PlayerController player;
+
     Rigidbody rb;
+    
     Vector3 startingLocation;
+    
     Quaternion startingRotation;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
-    {
-        startingLocation = gameObject.transform.position;
-
-        startingRotation = gameObject.transform.rotation;
+    { 
+        rb = GetComponent<Rigidbody>();
     }
 
-    // Update is called once per frame
     void Update()
     {
         
     }
-    public void Reset()
-    {
-        //Instantiate(gameObject.transform.position, gameObject.transform.rotation);
-
-        gameObject.transform.position = startingLocation;
-
-        gameObject.transform.rotation = startingRotation;
-
-        rb.angularVelocity = Vector3.zero;
-
-        rb.linearVelocity = Vector3.zero;
-    }
+   
     private void OnTriggerEnter(Collider other)
     {
+        PlayerController pc = other.gameObject.GetComponent<PlayerController>();
         
+        if(pc)
+        {
+            pc.AddArrest();
+
+            pc.Reset();
+
+            //this.RemoveFromWorld();
+
+            return;
+        }
     }
+
+   /* public void RemoveFromWorld()
+    {
+        Destroy(gameObject);
+    }*/
 }
