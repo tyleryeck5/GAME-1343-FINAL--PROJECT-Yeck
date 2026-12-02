@@ -27,12 +27,12 @@ public class MainMenu : MonoBehaviour
     }
 
 
-    /*public void ExitApplication()
+    public void ExitApplication()
     {
         Debug.Log("Exit");
 #if UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;
 #endif
         Application.Quit();
-    }*/
+    }
 }

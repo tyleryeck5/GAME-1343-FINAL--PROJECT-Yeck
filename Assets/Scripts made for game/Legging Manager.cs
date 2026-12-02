@@ -41,9 +41,11 @@ public class LeggingManager : MonoBehaviour
 
     public void UpdateUI()
     {
-        //BarrelCountField.text = "" + BarGoal.score;
+        //BarrelCountField.text = "" + BarGoal.bs;
 
         ArrestsField.text = "" + player.arrests;
+
+
     }
 
    /* public void AddArrest(int playerChar)
