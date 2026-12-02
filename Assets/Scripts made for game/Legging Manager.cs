@@ -11,13 +11,16 @@ public class LeggingManager : MonoBehaviour
 
     public TextMeshProUGUI ArrestsField;
 
-    public Goal BarGoal;
+    public TextMeshProUGUI BarrelScoreField;
 
-   // public int ArrestsScore = 0;
+    public Goal BarrelScore;
+
+    public Goal BarrelCount;
 
     public PlayerController player;
 
     public int currentScore = 0;
+
     public int barrelCount = 0;
 
    
@@ -41,17 +44,13 @@ public class LeggingManager : MonoBehaviour
 
     public void UpdateUI()
     {
-        //BarrelCountField.text = "" + BarGoal.bs;
+        BarrelCountField.text = "" + BarrelScore.barrelScore;
 
         ArrestsField.text = "" + player.arrests;
 
+        BarrelScoreField.text = "" + BarrelCount.count;
 
     }
-
-   /* public void AddArrest(int playerChar)
-    {
-        if(playerChar == 0) {ArrestsScore++;}
-    }*/
 
     public void AddScore(int value)
     {

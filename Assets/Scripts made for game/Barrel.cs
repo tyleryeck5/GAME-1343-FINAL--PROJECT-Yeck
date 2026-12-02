@@ -2,12 +2,12 @@ using UnityEngine;
 
 public class Barrel : MonoBehaviour
 {
-    Vector3 StartingLocation = Vector3.zero;
-    Quaternion StartingRotation = Quaternion.identity;
+    Vector3 StartingLocation= Vector3.zero;
+    Quaternion StartingRotation= Quaternion.identity;
 
     Rigidbody rb;
 
-    public int barrelScore = 100; 
+    //public int barrelScore = 100; 
 
     void Start()
     {
@@ -16,4 +16,5 @@ public class Barrel : MonoBehaviour
         rb = gameObject.GetComponent<Rigidbody>();
     }
 
+    
 }

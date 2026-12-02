@@ -2,19 +2,23 @@ using UnityEngine;
 
 public class Goal : MonoBehaviour
 {
+    public int barrelScore = 0;
+
+    public int count = 0;
 
     private void OnTriggerEnter(Collider other)
     {
-        Debug.Log("Goal: " + other.gameObject.name);
+        //Debug.Log("Goal: " + other.gameObject.name);
 
-        Barrel bs = other.gameObject.GetComponent<Barrel>();
+        Barrel bs = other.gameObject.GetComponentInParent<Barrel>();
         if (bs)
         {
-            LeggingManager.instance.AddScore(bs.barrelScore); 
+            barrelScore+=100;
+            count++;
+            LeggingManager.instance.AddScore(barrelScore); 
 
-            Debug.Log("Barrel score: "+ bs.barrelScore);
-
-            Destroy(bs);
+            Debug.Log("Barrel score: "+ barrelScore + " " + "Barrel Count: "+ count);
+            Destroy(bs.gameObject);
         }
     }
 }
